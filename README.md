@@ -1,6 +1,6 @@
 # Hi, I'm Arya
 
-Grade 12 student in the GTA (Richmond Hill / Aurora) building hands-on IT, QA, and security projects while aiming for entry-level IT Support, Helpdesk, or QA roles.
+Grade 12 student in the GTA (Richmond Hill / Aurora) building hands-on IT, QA, and security projects while aiming for entry-level IT Support, Cyber Security, Software Developer, Helpdesk, or QA roles.
 
 ## What I'm Working On
 - **triage-log** — Local Python + SQLite CLI for deduplicating events and tracking incidents.
