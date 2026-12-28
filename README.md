@@ -1,16 +1,17 @@
-## Hi there, I'm Arya 👋
+# Hi, I'm Arya
 
-I am a high school student passionate about **Cybersecurity**. I love building hands-on projects, from configuring hardware to exploring network security.
+Grade 12 student in the GTA (Richmond Hill / Aurora) building hands-on IT, QA, and security projects while aiming for entry-level IT Support, Helpdesk, or QA roles.
 
-### 🛠️ What I'm Working On (Currently)
-- 🌐 Building and troubleshooting **Meshtastic Networks**
-- 🚁 Researching **Drone Technology** and cross-border regulations
-- 💻 Preparing for the **Digital Technologies** program at York University
+## What I'm Working On
+- **triage-log** — Local Python + SQLite CLI for deduplicating events and tracking incidents.
+- **QA & Testing** — Playtesting, bug reporting, and verification workflows.
+- **Networking & Hardware** — Hands-on troubleshooting, Meshtastic nodes, and drone/RF regulations.
+- **University Prep** — Cyber Science & Digital Technologies pathways.
 
-### 🚀 Tech Stack & Tools (Learning)
-- **Networking:** Router Configuration, Mesh Systems, Hardware Troubleshooting
-- **Languages:** Python (learning), Bash, HTML
-- **Other:** Drone Hardware, Linux (learning)
+## Skills (Honest Snapshot)
+- **Foundations:** Python (learning), SQLite basics, Git & GitHub, Windows/PowerShell troubleshooting
+- **Workflows:** QA test notes, incident triage, basic network diagnostics
 
-### 📫 How to Reach Me
-- [LinkedIn](https://www.linkedin.com/in/arya-valizadeh-24718a347/)
+## Links
+- GitHub: https://github.com/aryavali09
+- LinkedIn: https://www.linkedin.com/in/arya-valizadeh-24718a347/
